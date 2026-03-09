@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Van Horne</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="lib/leaflet-1.9.4/leaflet.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+
+
+
+<body>
+    <!-- Sidebar -->
+    <div id="sidebar">
+        <div class="sidebar-image">
+            <img src="img/VH8.jpg" alt="Entrepôt Van Horne" class="sidebar-photo">
+        </div>
+
+        <h2 style="font-size: 43px;">L’entrepôt</br>Van Horne</h2>
+            <p>Développement du site de l’entrepôt Van Horne en espaces créatifs & Hôtel</p>
+            <p class="sidebar-description">
+            Le projet entreprend la requalification de l’emblématique entrepôt Van Horne en un complexe multifonctionnel réunissant un hôtel, 
+            des ateliers d'artistes, des commerces et des lieux de rencontre. 
+            L’intervention met en valeur le caractère industriel du bâtiment tout en lui donnant une nouvelle 
+            vocation ancrée dans la vie culturelle et urbaine du quartier.
+        </p>
+        <hr>
+
+        <button id="btn-vue-generale" class="btn-nav">
+            Les bâtiments industriels du quartier Mile-end
+        </button>
+
+        <button id="btn-vue-vanhorne" class="btn-nav">
+            Contexte Van Horne
+        </button>
+
+        <button id="btn-images-projet" class="btn-nav">
+        Le projet de rénovation de l’édifice Van Horne.
+        </button>
+
+    </div> 
+
+
+    <!-- Map -->
+<div id="map">
+    <!-- Conteneur de légende rempli par JS -->
+    <div class="legend" id="legend"></div>
+</div>
+       
+
+
+    <!-- OVERLAY IMAGES PROJET -->
+    <div id="project-overlay" class="overlay-hidden">
+        <div class="overlay-content">
+            <span id="close-overlay" class="close-btn">✕</span>
+            <h2 class="overlay-title">
+                Développement du site de l’entrepôt Van Horne. Espaces créatifs & Hôtel
+            </h2>
+
+            <div class="overlay-grid">
+                <div><img src="img/VH1.png"><p>Mettre en valeur le patrimoine bâti et l’identité du site.</p></div>
+                <div><img src="img/VH2.png"><p>Les espaces commerciaux et la rue partagée.</p></div>
+                <div><img src="img/VH3.png"><p>La nouvelle aile – 55 Van Horne.</p></div>
+                <div><img src="img/VH0.png"><p>Créer un pôle d’animation culturelle et économique.</p></div>
+                <div><img src="img/VH5.png"><p>Le château d’eau. Retisser les liens avec le quartier.</p></div>
+                <div><img src="img/VH6.png"><p>Favoriser une mixité fonctionnelle et sociale.</p></div>
+            </div>
+
+            <p class="overlay-description">
+                Le futur complexe intégrera plusieurs composantes complémentaires :
+                Un hôtel de 120 chambres, conçu pour accueillir une clientèle variée dans un cadre contemporain et inspirant.
+                3 888 m² d’ateliers pour artistes, offrant des espaces lumineux, modulables et accessibles pour soutenir la création locale.
+                Des commerces et des espaces de restauration, destinés à animer le rez-de-chaussée et à renforcer l’attractivité du site.
+                Une arcade commerciale, créant un passage animé et convivial au cœur du projet.
+                Un restaurant et un café-terrasse au rez-de-chaussée, ouverts sur l’espace public et favorisant l’animation du secteur
+                Un café-terrasse et une serre sur le toit, offrant un espace vert unique et une vue dégagée sur le quartier.
+                            </p>
+
+            <p class="overlay-description">
+                Source : L’Office de consultation publique de Montréal (OCPM), 2025.
+            </p>
+    </div>
+</div>
+
+<!-- Leaflet JS -->
+<script src="lib/leaflet-1.9.4/leaflet-src.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
